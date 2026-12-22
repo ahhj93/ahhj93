@@ -1,35 +1,12 @@
-<!-- 👋 Wave -->
-<p align="center">
-  <img src="./assets/wave.svg" width="200" alt="wave"/>
-</p>
+<img src="./assets/wave.svg" width="200" align="right" alt="pixel art character waving"/>
 
-<!-- 🎀 Typing intro -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&pause=1200&color=FF6FAE&center=true&vCenter=true&width=520&lines=Hi%2C+I'm+Bryan+~;I+code+in+Python%2C+C%2C+OCaml+%26+VHDL;I+love+pretty+UIs+%26+clean+code;Welcome+to+my+little+corner"/>
-    <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=600&size=22&pause=1200&color=E0457B&center=true&vCenter=true&width=520&lines=Hi,+I'm+Bryan+~;I+code+in+Python,+C,+OCaml+%26+VHDL;I+love+pretty+UIs+%26+clean+code;Welcome+to+my+little+corner" alt="typing"/>
-  </picture>
-</p>
+# hi, I'm Bryan
 
-<p align="center">
-  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=ahhj93&label=profile%20views&color=ff6fae&style=for-the-badge"/>
-  <img alt="Wakatime" src="https://wakatime.com/badge/user/981b305b-8372-4d3e-8d15-be7329c754a3.svg?style=for-the-badge"/>
-</p>
+he/him. I code in Python, C, OCaml and VHDL, and I love pretty UIs and clean code.
 
-<br/>
+I also do web stuff in HTML, CSS and JS, write in LaTeX and Markdown, and switch between Ubuntu, Windows and macOS.
 
-### 🌷 about me
-
-```js
-const bryan = {
-  pronouns: "he/him",
-  code:     ["Python", "C", "OCaml", "VHDL"],
-};
-```
-
-<br/>
-
-### 🎀 tools & languages
+<br clear="right"/>
 
 <p align="center">
   <picture>
@@ -38,9 +15,7 @@ const bryan = {
   </picture>
 </p>
 
-<br/>
-
-### 🌸 stats
+## stats
 
 <p align="center">
   <picture>
@@ -65,4 +40,9 @@ const bryan = {
     <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/wakatime?username=ahhj93&card_width=900&hide_border=true&bg_color=1a1020&title_color=ff6fae&text_color=f4c2d7&icon_color=ff8fc6"/>
     <img width="99%" src="https://github-stats-extended.vercel.app/api/wakatime?username=ahhj93&card_width=900&hide_border=true&bg_color=ffe5ec&title_color=e0457b&text_color=8a4a63&icon_color=fb6f92" alt="wakatime"/>
   </picture>
+</p>
+
+<p align="center">
+  <img alt="Profile views" src="https://komarev.com/ghpvc/?username=ahhj93&label=profile%20views&color=ff6fae&style=for-the-badge"/>
+  <img alt="Wakatime" src="https://wakatime.com/badge/user/981b305b-8372-4d3e-8d15-be7329c754a3.svg?style=for-the-badge"/>
 </p>
