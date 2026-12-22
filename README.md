@@ -1,6 +1,6 @@
 <img src="./assets/wave.svg" width="200" align="right" alt="pixel art character waving"/>
 
-# hi, I'm Bryan
+### hi, I'm Bryan
 
 he/him. I code in Python, C, OCaml and VHDL, and I love pretty UIs and clean code.
 
@@ -15,7 +15,7 @@ I also do web stuff in HTML, CSS and JS, write in LaTeX and Markdown, and switch
   </picture>
 </p>
 
-## stats
+### stats
 
 <p align="center">
   <picture>
