@@ -37,8 +37,8 @@ I also do web stuff in HTML, CSS and JS, write in LaTeX and Markdown, and switch
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/wakatime?username=ahhj93&card_width=900&hide_border=true&bg_color=1a1020&title_color=ff6fae&text_color=f4c2d7&icon_color=ff8fc6"/>
-    <img width="99%" src="https://github-stats-extended.vercel.app/api/wakatime?username=ahhj93&card_width=900&hide_border=true&bg_color=ffe5ec&title_color=e0457b&text_color=8a4a63&icon_color=fb6f92" alt="wakatime"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/wakatime?username=ahhj93&card_width=900&hide_border=true&bg_color=1a1020&title_color=ff6fae&text_color=f4c2d7&icon_color=ff8fc6&v=2"/>
+    <img width="99%" src="https://github-stats-extended.vercel.app/api/wakatime?username=ahhj93&card_width=900&hide_border=true&bg_color=ffe5ec&title_color=e0457b&text_color=8a4a63&icon_color=fb6f92&v=2" alt="wakatime"/>
   </picture>
 </p>
 
